@@ -1,0 +1,37 @@
+/* Design tokens taken from matthummel.com (labs-refresh.css, 3.86.0) and labs.matthummel.com
+   (global.css), read 25 Dec 2026. Light only. Copy this file into each project.
+   Paid templates: buyers change these values. No names or domains belong here. */
+:root {
+  color-scheme: light;
+
+  /* Surfaces and text */
+  --ui-bg: #f4f7fb;
+  --ui-canvas: #eaf0f8;
+  --ui-card: #ffffff;
+  --ui-ink: #0a1222;
+  --ui-ink-2: #1f2b40;
+  --ui-muted: #36435a;
+  --ui-line: #bcc8dc;
+  --ui-field-line: #6b7a96;
+
+  /* Color */
+  --ui-accent: #1d5fd6;
+  --ui-accent-strong: #1650b8; /* links, focus ring */
+  --ui-navy: #0f2a52;          /* table headers */
+  --ui-ok: #3f7a0b;
+  --ui-warn: #92500a;
+  --ui-bad: #b91c1c;
+
+  /* Gradients */
+  --ui-grad-head: linear-gradient(90deg, #15803d 0%, #1d5fd6 100%);   /* headlines, button fill */
+  --ui-grad-cta: linear-gradient(135deg, #a3e635 0%, #22d3ee 100%);   /* one main CTA, navy text */
+  --ui-grad-brand: linear-gradient(90deg, #3b82f6 0%, #22d3ee 52%, #a3e635 100%); /* rules and bars only */
+
+  /* Shape and type */
+  --ui-radius-card: 20px;
+  --ui-radius-field: 10px;
+  --ui-radius-pill: 999px;
+  --ui-font-display: "Inter Variable", Inter, system-ui, sans-serif;
+  --ui-font-body: "IBM Plex Sans Variable", "IBM Plex Sans", system-ui, sans-serif;
+  --ui-font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
