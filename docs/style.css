@@ -1,0 +1,29 @@
+/* Light only. Colors copied from the brand tokens. */
+:root{--page:#f4f7fb;--canvas:#eaf0f8;--card:#fff;--ink:#0a1222;--muted:#36435a;--line:#bcc8dc;--link:#1650b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.6 "IBM Plex Sans",system-ui,sans-serif;color-scheme:light;border-top:6px solid #3b82f6;border-image:linear-gradient(90deg,#3b82f6,#22d3ee 52%,#a3e635) 6 0 0 0}
+header,main,footer{max-width:52rem;margin:0 auto;padding:1rem}
+header{display:flex;justify-content:space-between;align-items:center}
+a{color:var(--link)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem}
+h1,h2,h3,.mark{font-family:Inter,system-ui,sans-serif;font-weight:800;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,6vw,3.25rem);margin:.4rem 0}
+h2{margin:2.5rem 0 1rem;font-size:1.6rem}
+h3{margin:0 0 .25rem;font-size:1.05rem}
+.mark{text-transform:uppercase;letter-spacing:.06em;font-size:.9rem;text-decoration:none;color:var(--ink)}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;color:var(--link);margin:1.5rem 0 0}
+.lead{color:var(--muted);font-size:1.2rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.4rem;margin:0 .4rem .6rem 0;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:700;text-decoration:none;color:var(--ink)}
+.cta{border:0;background:linear-gradient(135deg,#a3e635,#22d3ee)}
+nav{display:flex;flex-wrap:wrap;gap:0 1.25rem}
+nav a{padding:.6rem 0}
+img{display:block;max-width:100%;height:auto;margin:1rem auto;border:1.5px solid var(--line);border-radius:14px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:1.1rem 1.25rem;margin:0 0 .75rem}
+ol.card,ul.card{padding-left:2.5rem}
+.grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.grid .card{margin:0}
+.grid p{margin:0;color:var(--muted)}
+summary{cursor:pointer;font-weight:700;min-height:2rem}
+footer{color:var(--muted);border-top:1px solid var(--line);margin-top:3rem}
