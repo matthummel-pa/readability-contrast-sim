@@ -15,7 +15,7 @@ h3{margin:0 0 .4rem;font-size:1.125rem}
 .mark{text-transform:uppercase;letter-spacing:.04em;font-size:1.125rem;text-decoration:none}
 .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;margin:3rem 0 0}
 .lead{max-width:54ch;font-size:1.2rem}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.25rem;margin:0 .4rem .6rem 0;border:1px solid var(--ink);background:#fff;font-weight:700;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.25rem;margin:0 .4rem .6rem 0;border:1px solid var(--ink);background:#fff;font-family:Inter,system-ui,sans-serif;font-weight:700;text-decoration:none}
 .cta{background:var(--ink);color:#fff}
 .btn:hover,.btn:focus-visible{background:var(--ink);color:var(--lime)}
 nav{display:flex;flex-wrap:wrap;gap:0 1.25rem}
