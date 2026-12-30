@@ -19,13 +19,13 @@ function ColorInput({ label, value, onChange }: { label: string; value: RGB; onC
     <div>
       <label htmlFor={id} className="font-bold">{label}</label>
       <div className="mt-1 flex gap-2">
-        <input type="color" aria-label={`${label} picker`} value={toHex(value)} onChange={(e) => { setDraft(null); onChange(parseColor(e.target.value)!); }} className="h-12 w-14 shrink-0 cursor-pointer rounded-field border border-field bg-card p-1" />
+        <input type="color" aria-label={`${label} picker`} value={toHex(value)} onChange={(e) => { setDraft(null); onChange(parseColor(e.target.value)!); }} className="h-12 w-14 shrink-0 cursor-pointer border border-field bg-card p-1" />
         <input id={id} className="field font-mono" value={draft ?? toHex(value)} spellCheck={false} autoComplete="off" aria-invalid={bad} aria-describedby={`${id}-help`}
           onChange={(e) => { setDraft(e.target.value); const c = parseColor(e.target.value); if (c) onChange(c); }}
           onBlur={() => { if (!bad) setDraft(null); }} />
       </div>
       <p id={`${id}-help`} className={`mt-1 text-sm ${bad ? 'font-bold text-bad' : 'text-muted'}`}>
-        {bad ? 'Not a color yet. Try #1d5fd6 or rgb(29, 95, 214).' : `rgb(${value.join(', ')})`}
+        {bad ? 'Not a color yet. Try #0a192f or rgb(10, 25, 47).' : `rgb(${value.join(', ')})`}
       </p>
     </div>
   );
@@ -57,9 +57,9 @@ export function Contrast({ fg, bg, setFg, setBg }: Props) {
   };
 
   return (
-    <section aria-labelledby="contrast-h" className="mt-10">
-      <h2 id="contrast-h" className="text-2xl font-extrabold">Color contrast</h2>
-      <div className="mt-4 grid gap-5 lg:grid-cols-2">
+    <section aria-labelledby="contrast-h" className="mt-14">
+      <h2 id="contrast-h" className="section-h">Color contrast</h2>
+      <div className="mt-4 grid gap-8 lg:grid-cols-2">
         <div className="card">
           <div key={pickers} className="grid gap-3 sm:grid-cols-2">
             <ColorInput label="Text color" value={fg} onChange={(c) => { setFg(c); setNote(''); }} />
@@ -77,13 +77,13 @@ export function Contrast({ fg, bg, setFg, setBg }: Props) {
                 <option value={7}>7:1 (AAA text)</option>
               </select>
             </label>
-            <button type="button" className="btn btn-cta" onClick={nudge}>Suggest closest accessible color</button>
+            <button type="button" className="btn" onClick={nudge}>Suggest closest accessible color</button>
           </div>
           <p role="status" className="mt-3 min-h-6 text-muted">{note}</p>
         </div>
 
-        <div className="card card-ring">
-          <p role="status" className="font-display text-4xl font-black tracking-tight">{showRatio(r)}:1</p>
+        <div className="card-key">
+          <p role="status" className="font-display text-6xl font-extrabold tracking-tighter">{showRatio(r)}:1</p>
           <ul className="mt-3 divide-y divide-line">
             {CHECKS.map((c) => (
               <li key={c.name} className="flex justify-between gap-3 py-2">
@@ -92,7 +92,7 @@ export function Contrast({ fg, bg, setFg, setBg }: Props) {
               </li>
             ))}
           </ul>
-          <div className="mt-4 overflow-hidden rounded-field border border-line p-4" style={{ color: toHex(fg), background: toHex(bg) }}>
+          <div className="mt-4 overflow-hidden border border-line p-4" style={{ color: toHex(fg), background: toHex(bg) }}>
             <div style={{ filter: tired.blur ? 'blur(.9px)' : undefined, fontSize: tired.small ? 12 : 17, opacity: tired.glare ? 0.7 : 1 }}>
               <p className="font-display text-[1.4em] font-extrabold">Sample heading</p>
               <p className="mt-1">We answer the phone, show up on time and explain the bill before we send it.</p>
@@ -111,11 +111,11 @@ export function Contrast({ fg, bg, setFg, setBg }: Props) {
           </fieldset>
         </div>
       </div>
-      <div className="card mt-5">
+      <div className="card mt-8">
         <h3 className="font-bold">CSS for these colors</h3>
-        <pre tabIndex={0} aria-label="CSS custom properties" className="mt-2 overflow-x-auto rounded-field bg-canvas p-3 font-mono text-sm">{cssVars(fg, bg)}</pre>
+        <pre tabIndex={0} aria-label="CSS custom properties" className="mt-2 overflow-x-auto bg-canvas p-3 font-mono text-sm">{cssVars(fg, bg)}</pre>
         <div className="mt-3 flex flex-wrap gap-3">
-          <button type="button" className="btn btn-solid" onClick={copy}>Copy CSS</button>
+          <button type="button" className="btn" onClick={copy}>Copy CSS</button>
           <button type="button" className="btn btn-outline" onClick={() => { track('summary_printed'); window.print(); }}>Print 1-page summary</button>
         </div>
       </div>

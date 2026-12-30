@@ -19,23 +19,31 @@ export function App() {
     <>
       <div className="screen-only">
         <header className="border-b border-line bg-card">
-          <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-            <a href="https://matthummel.com/" className="headline py-2 font-display text-sm font-black uppercase tracking-[0.06em]">Matt Hummel</a>
+          <div className="wrap flex items-center justify-between gap-3 py-4">
+            <a href="https://matthummel.com/" className="wordmark py-2">Matt Hummel</a>
             <a href="https://labs.matthummel.com/" className="py-2 font-display text-sm font-bold underline underline-offset-4">Dev hub</a>
           </div>
         </header>
-        <main id="main" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+        <main id="main" tabIndex={-1} className="wrap py-12 sm:py-20">
           <p className="eyebrow">Free tool</p>
-          <h1 className="headline mt-4 pb-1 text-[clamp(2.1rem,7vw,3.5rem)] font-black leading-[1.04] tracking-[-0.035em]">Is your page tiring to read</h1>
-          <p className="mt-4 max-w-2xl text-lg text-muted">Check your colors and your copy in one place. Everything runs in your browser, so your text is never sent anywhere.</p>
+          <h1 className="headline mt-5">Is your page <mark>tiring to read</mark></h1>
+          <p className="mt-8 max-w-2xl text-lg">Check your colors and your copy in one place. Everything runs in your browser, so your text is never sent anywhere.</p>
           <Contrast fg={fg} bg={bg} setFg={setFg} setBg={setBg} />
           <Prose text={text} setText={setText} report={report} />
-          <aside className="card mt-10">
-            <h2 className="text-lg font-bold">Want a hand with the fixes?</h2>
+          <aside className="card mt-14">
+            <h2 className="text-xl font-extrabold">Want a hand with the fixes?</h2>
             <p className="mt-1 text-muted">I build and repair sites for small businesses and agencies. The results are yours either way.</p>
-            <a className="mt-2 inline-block py-2 font-bold text-accent underline underline-offset-4" href="https://matthummel.com/" onClick={() => track('cta_click')}>See my work at matthummel.com</a>
+            <a className="mt-2 inline-block py-2 font-bold underline underline-offset-4" href="https://matthummel.com/" onClick={() => track('cta_click')}>See my work at matthummel.com</a>
           </aside>
         </main>
+        <footer className="bar">
+          <div className="wrap">
+            <a href="https://matthummel.com/">matthummel.com</a>
+            <a href="https://labs.matthummel.com/">More free tools</a>
+            <a href="https://github.com/matthummel-pa/readability-contrast-sim">Source on GitHub</a>
+            <a className="dot" href="https://matthummel.com/hire/">Available for projects</a>
+          </div>
+        </footer>
       </div>
       <PrintSheet fg={fg} bg={bg} report={report} />
     </>

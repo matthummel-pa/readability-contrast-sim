@@ -6,7 +6,7 @@ Find color contrast and hard-to-read copy problems side by side, with fixes.
 
 **[Try it live](https://readability-contrast-sim.netlify.app/)** · **[Help and support](https://matthummel-pa.github.io/readability-contrast-sim/)** · **[Release notes](https://github.com/matthummel-pa/readability-contrast-sim/releases)**
 
-![License: MIT](https://img.shields.io/badge/license-MIT-1d5fd6) ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-15803d) ![Free](https://img.shields.io/badge/price-free-0f2a52)
+![License: MIT](https://img.shields.io/badge/license-MIT-0a192f) ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-0a192f) ![Free](https://img.shields.io/badge/price-free-0a192f)
 
 **Who it is for:** Designers, developers and writers who want readable pages.
 

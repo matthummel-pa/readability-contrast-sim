@@ -16,5 +16,5 @@
 
 ## Design
 - Follow `BRAND.md`. Keep a copy of `tokens.css` inside this project.
-- Light only. Inter and IBM Plex, self-hosted. Gradient headlines, pill buttons, 20px cards.
+- Light only. Inter and IBM Plex, self-hosted. Navy on white, square corners, hairline rules, lime for signals only.
 - Header may use the Matt Hummel wordmark and link to the main site.
