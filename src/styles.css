@@ -11,6 +11,8 @@
 body { margin: 0; background: var(--ui-bg); color: var(--ui-ink); overflow-wrap: anywhere; accent-color: var(--ui-ink); }
 h1, h2, h3 { font-family: var(--ui-font-display); text-wrap: balance; }
 :focus-visible { outline: 2px solid var(--ui-ink); outline-offset: 3px; }
+/* Outside the layer on purpose: the rule above is unlayered and would win. */
+.bar :focus-visible { outline-color: #fff; }
 
 @layer components {
   .skip { position: absolute; left: -999px; }
@@ -34,7 +36,6 @@ h1, h2, h3 { font-family: var(--ui-font-display); text-wrap: balance; }
   .bar > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: .25rem; }
   .bar a { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; }
   .bar a:hover { color: var(--ui-lime); }
-  .bar :focus-visible { outline-color: #fff; }
   .dot::before { content: ""; width: .5rem; height: .5rem; background: var(--ui-lime); }
   /* Word swaps in the plain English preview */
   .swap { background: rgb(10 25 47 / .1); color: inherit; padding: 0 .15em; text-decoration: underline dotted; }
