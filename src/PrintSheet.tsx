@@ -18,7 +18,7 @@ export function PrintSheet({ fg, bg, report }: { fg: RGB; bg: RGB; report: Repor
     <div className="print-only">
       <h1 style={{ fontSize: '18pt', fontWeight: 800 }}>Contrast and readability summary</h1>
       <p>{new Date().toLocaleDateString()}</p>
-      <div className="swatch" style={{ color: toHex(fg), background: toHex(bg), border: '1px solid #6b7a96', padding: 12, marginTop: 8, fontSize: '14pt' }}>
+      <div className="swatch" style={{ color: toHex(fg), background: toHex(bg), border: '1px solid #6b7587', padding: 12, marginTop: 8, fontSize: '14pt' }}>
         Sample text: {toHex(fg)} on {toHex(bg)}
       </div>
       <h2 style={{ marginTop: 12, fontWeight: 700 }}>Contrast {showRatio(r)}:1</h2>
